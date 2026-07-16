@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atul's Son Aman | Gaming Assistant & Guides</title>
+    <!-- Modern Gaming Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        orbitron: ['Orbitron', 'sans-serif'],
+                        rajdhani: ['Rajdhani', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0b0b0f',
+                        cardBg: '#121218',
+                        panelBg: '#181824',
+                        neonPurple: '#a824ff',
+                        neonBlue: '#00d8ff',
+                        neonGreen: '#2eff14',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .neon-text { text-shadow: 0 0 10px rgba(0, 216, 255, 0.4); }
+        .premium-border { border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.3s ease; }
+        .premium-border:hover { border-color: #00d8ff; box-shadow: 0 4px 20px rgba(0, 216, 255, 0.1); }
+        .purple-border:hover { border-color: #a824ff; box-shadow: 0 4px 20px rgba(168, 36, 255, 0.1); }
+        /* Smooth Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: #0b0b0f; }
+        ::-webkit-scrollbar-thumb { background: #181824; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #00d8ff; }
+    </style>
+</head>
+<body class="bg-darkBg text-gray-300 font-rajdhani tracking-wide overflow-x-hidden selection:bg-neonBlue selection:text-black">
+
+    <!-- HEADER / NAVIGATION -->
+    <nav class="fixed top-0 w-full z-50 bg-darkBg/90 backdrop-blur-md border-b border-gray-900 px-6 py-4 flex justify-between items-center">
+        <div class="font-orbitron text-lg font-black tracking-widest text-white">
+            ATUL'S SON <span class="text-neonBlue">AMAN</span>
+        </div>
+        <!-- Links -->
+        <div class="hidden lg:flex space-x-8 text-xs font-bold font-orbitron uppercase tracking-wider">
+            <a href="#home" class="hover:text-neonBlue transition-colors">Home</a>
+            <a href="#games" class="hover:text-neonBlue transition-colors">Games</a>
+            <a href="#tips" class="hover:text-neonPurple transition-colors">Pro Tips</a>
+            <a href="#news" class="hover:text-neonPurple transition-colors">News</a>
+            <a href="#tools" class="hover:text-neonGreen transition-colors">Gaming Tools</a>
+            <a href="#community" class="hover:text-neonGreen transition-colors">Join Clan</a>
+        </div>
+        <!-- Menu Button for Mobile -->
+        <button id="menu-btn" class="lg:hidden text-neonBlue focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-darkBg border-b border-gray-950 flex flex-col space-y-4 p-6 font-orbitron text-center text-xs tracking-wider shadow-2xl">
+            <a href="#home" class="block text-gray-300 hover:text-neonBlue py-2">Home</a>
+            <a href="#games" class="block text-gray-300 hover:text-neonBlue py-2">Games</a>
+            <a href="#tips" class="block text-gray-300 hover:text-neonPurple py-2">Pro Tips</a>
+            <a href="#news" class="block text-gray-300 hover:text-neonPurple py-2">News</a>
+            <a href="#tools" class="block text-gray-300 hover:text-neonGreen py-2">Gaming Tools</a>
+            <a href="#community" class="block text-gray-300 hover:text-neonGreen py-2">Join Clan</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-screen flex flex-col items-center justify-center text-center px-4 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-purple-950/10 via-darkBg to-darkBg">
+        <div class="z-10 max-w-4xl mx-auto">
+            <div class="inline-flex items-center space-x-2 bg-cardBg border border-gray-800 px-4 py-1.5 rounded-full text-[11px] font-bold tracking-widest text-neonGreen mb-6 uppercase">
+                <span class="w-2 h-2 bg-neonGreen rounded-full animate-pulse"></span>
+                <span>Squad Setup Online</span>
+            </div>
+            <h1 class="font-orbitron text-4xl sm:text-6xl md:text-7xl font-black text-white mb-6 tracking-tight uppercase leading-none">
+                YOUR PERSONAL <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-neonBlue to-neonPurple neon-text">GAMING ASSISTANT</span>
+            </h1>
+            <p class="text-base sm:text-lg md:text-xl text-gray-400 max-w-xl mx-auto mb-10 font-normal">
+                Aman ke saath game badhao, <span class="text-neonGreen font-semibold">skills improve karo!</span> Lobbies dominate karne ke sahi tareeke aur customized settings yahan milengi.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 w-full px-4">
+                <a href="#games" class="w-full sm:w-auto bg-neonBlue text-black font-orbitron font-bold px-8 py-3.5 tracking-wider text-xs uppercase hover:bg-white transition-all shadow-md">
+                    Explore Games
+                </a>
+                <a href="#tools" class="w-full sm:w-auto bg-cardBg border border-gray-800 hover:border-neonPurple text-white font-orbitron font-bold px-8 py-3.5 tracking-wider text-xs uppercase transition-all">
+                    Open Toolkit
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAME RECOMMENDATIONS SECTION -->
+    <section id="games" class="py-24 px-6 max-w-7xl mx-auto border-t border-gray-900">
+        <div class="flex flex-col md:flex-row md:justify-between items-start md:items-end mb-16 gap-6">
+            <div>
+                <h2 class="font-orbitron text-2xl font-black text-white uppercase tracking-wider">Top Recommended Games</h2>
+                <p class="text-gray-500 mt-1 text-sm">Competetive games jo aaj kal trending hain aur jinhe Aman suggest karta hai.</p>
+            </div>
+            <div class="w-full md:w-72">
+                <input type="text" id="game-search" placeholder="Search game (e.g., BGMI, Free Fire)..." class="w-full bg-cardBg border border-gray-800 rounded px-3 py-2 focus:outline-none focus:border-neonBlue text-white text-sm transition-all placeholder-gray-600">
+            </div>
+        </div>
+
+        <div id="games-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Game 1 -->
+            <div class="game-card bg-cardBg p-6 premium-border rounded" data-title="bgmi battlegrounds mobile india pubg mobile">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="text-[10px] font-bold px-2 py-0.5 bg-red-950 text-red-400 rounded border border-red-900 font-orbitron uppercase">Mobile</span>
+                    <span class="text-gray-700 font-orbitron text-xs">// 01</span>
+                </div>
+                <h3 class="text-lg font-bold font-orbitron text-white mb-2">BGMI</h3>
+                <p class="text-gray-400 text-sm font-normal leading-relaxed">India ka sabse bada battle royale game. Agar esports tier scrims khelne hain ya lag-free gyroscope chalana hai, toh ye perfect choice hai.</p>
+            </div>
+            <!-- Game 2 -->
+            <div class="game-card bg-cardBg p-6 premium-border purple-border rounded" data-title="free fire ff max mobile">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="text-[10px] font-bold px-2 py-0.5 bg-purple-950 text-purple-400 rounded border border-purple-900 font-orbitron uppercase">Mobile</span>
+                    <span class="text-gray-700 font-orbitron text-xs">// 02</span>
+                </div>
+                <h3 class="text-lg font-bold font-orbitron text-white mb-2">Free Fire Max</h3>
+                <p class="text-gray-400 text-sm font-normal leading-relaxed">Fast action combat shooter. Device chahe low-end ho ya high-end, iski customized sensi se accurate drag headshots lagna aasan ho jata hai.</p>
+            </div>
+            <!-- Game 3 -->
+            <div class="game-card bg-cardBg p-6 premium-border rounded" data-title="valorant val pc tactical shooter computer">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="text-[10px] font-bold px-2 py-0.5 bg-blue-950 text-blue-400 rounded border border-blue-900 font-orbitron uppercase">PC Game</span>
+                    <span class="text-gray-700 font-orbitron text-xs">// 03</span>
+                </div>
+                <h3 class="text-lg font-bold font-orbitron text-white mb-2">Valorant</h3>
+                <p class="text-gray-400 text-sm font-normal leading-relaxed">5v5 tactical hero shooter. Mumbai servers me low ping par high-accuracy aiming aur lineup strategies ke sath match nikalne ke liye best hai.</p>
+            </div>
+            <!-- Game 4 -->
+            <div class="game-card bg-cardBg p-6 premium-border purple-border rounded" data-title="gta v grand theft auto v rp roleplay computer pc">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="text-[10px] font-bold px-2 py-0.5 bg-amber-950 text-amber-400 rounded border border-amber-900 font-orbitron uppercase">PC / Roleplay</span>
+                    <span class="text-gray-700 font-orbitron text-xs">// 04</span>
+                </div>
+                <h3 class="text-xl font-bold font-orbitron text-white mb-2">GTA V / Roleplay</h3>
+                <p class="text-gray-400 text-sm font-normal leading-relaxed">Indian custom RP servers ka craze bohot zyada hai. Chill gaming, fun streams aur content creation ke liye sabse mast sandbox game hai.</p>
+            </div>
+            <!-- Game 5 -->
+            <div class="game-card bg-cardBg p-6 premium-border rounded" data-title="minecraft survival creative block smp java pe pocket edition">
+                <div class="flex justify-between items-start mb-6">
+                    <span class="text-[10px] font-bold px-2 py-0.5 bg-emerald-950 text-emerald-400 rounded border border-emerald-900 font-orbitron uppercase">Cross-Platform</span>
+                    <span class="text-gray-700 font-orbitron text-xs">// 05</span>
+                </div>
+                <h3 class="text-lg font-bold font-orbitron text-white mb-2">Minecraft</h3>
+                <p class="text-gray-400 text-sm font-normal leading-relaxed">Apna khud ka server ya SMP bano, survival grinds karo aur unique designs khade karo. Dimag chalane aur strategy built karne ka aasan tarika.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRO TIPS & TRICKS -->
+    <section id="tips" class="py-24 bg-cardBg/30 border-y border-gray-900 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-orbitron text-2xl font-black text-white uppercase tracking-wider">Aman's Gaming Guides</h2>
+                <p class="text-gray-500 text-sm mt-1">Lobbies me clutch karne aur rank push ke liye kuch important baatein.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="p-6 bg-cardBg rounded border border-gray-800 border-l-2 border-l-neonBlue">
+                    <h4 class="text-base font-bold text-white mb-2 font-orbitron uppercase tracking-wider">Clutch Mechanics (Squad Fight)</h4>
+                    <p class="text-gray-400 text-sm font-normal leading-relaxed">Jab bhi 1v3 ya 1v4 situation faste ho, toh kabhi panic mat karo. Ek sath poori squad ke samne push karne ki galti kabhi mat karna. Alag-alag cover positions lo aur unhe ek-ek karke isolate karke maro.</p>
+                </div>
+                <div class="p-6 bg-cardBg rounded border border-gray-800 border-l-2 border-l-neonPurple">
+                    <h4 class="text-base font-bold text-white mb-2 font-orbitron uppercase tracking-wider">Perfect Crosshair Placement</h4>
+                    <p class="text-gray-400 text-sm font-normal leading-relaxed">Run karte time ya tpp le rahe ho, apne crosshair ko hamesha dushman ke head-level par set rakho. Floor ki taraf aim rakhne wale players hamesha react karne me close fights haar jaate hain.</p>
+                </div>
+                <div class="p-6 bg-cardBg rounded border border-gray-800 border-l-2 border-l-neonGreen">
+                    <h4 class="text-base font-bold text-white mb-2 font-orbitron uppercase tracking-wider">Hardware Performance Check</h4>
+                    <p class="text-gray-400 text-sm font-normal leading-relaxed">Game khelne se pehle background me chal rahe faaltu apps ko band rakhein. Apne device ke refresh rate ko hamesha max frequency par select karein taaki frame drops bilkul na ke barabar hon.</p>
+                </div>
+                <div class="p-6 bg-cardBg rounded border border-gray-800 border-l-2 border-l-neonBlue">
+                    <h4 class="text-base font-bold text-white mb-2 font-orbitron uppercase tracking-wider">Zone Rotation Sense</h4>
+                    <p class="text-gray-400 text-sm font-normal leading-relaxed">Sirf aim achha hone se chicken dinner nahi milta. Map par dhyan do, agli safe zone kahan ban sakti hai use predict karo aur timing lagne se pehle hi center ya koi achha ridge pakad lo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST NEWS FEED -->
+    <section id="news" class="py-24 px-6 max-w-7xl mx-auto">
+        <h2 class="font-orbitron text-2xl font-black text-white uppercase tracking-wider mb-12">Latest Gaming News</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-cardBg border border-gray-900 p-6 flex flex-col justify-between rounded">
+                <div>
+                    <span class="text-[9px] font-bold text-neonGreen font-orbitron bg-neonGreen/5 px-2 py-0.5 border border-neonGreen/20 rounded">JUST NOW</span>
+                    <h4 class="text-base font-bold text-white mt-4 mb-2 font-orbitron hover:text-neonBlue cursor-pointer transition-colors">BGMI Upcoming Official Esports Roadmap Details</h4>
+                </div>
+                <p class="text-gray-500 text-xs mt-4">Naye official tournaments aur updates aane wale hain jahan new point system se competitive team positions tay hongi.</p>
+            </div>
+            <div class="bg-cardBg border border-gray-900 p-6 flex flex-col justify-between rounded">
+                <div>
+                    <span class="text-[9px] font-bold text-neonPurple font-orbitron bg-neonPurple/5 px-2 py-0.5 border border-neonPurple/20 rounded">UPDATE</span>
+                    <h4 class="text-base font-bold text-white mt-4 mb-2 font-orbitron hover:text-neonBlue cursor-pointer transition-colors">Valorant Mumbai Server Connection Performance Check</h4>
+                </div>
+                <p class="text-gray-500 text-xs mt-4">Kuch local networks par routing fix hone ke baad ab Mumbai servers me players ko flat sub-15ms ping milna shuru ho gayi hai.</p>
+            </div>
+            <div class="bg-cardBg border border-gray-900 p-6 flex flex-col justify-between rounded">
+                <div>
+                    <span class="text-[9px] font-bold text-gray-500 font-orbitron bg-gray-900 px-2 py-0.5 border border-gray-800 rounded">RECENT</span>
+                    <h4 class="text-base font-bold text-white mt-4 mb-2 font-orbitron hover:text-neonBlue cursor-pointer transition-colors">Mobile Game Rendering & 90 FPS Support List</h4>
+                </div>
+                <p class="text-gray-500 text-xs mt-4">Naye update updates ke baad ab kaafi saare budget mid-range mobile processors ko flat smooth graphics par 90 FPS milna shuru hua hai.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GAMING TOOLS SECTION -->
+    <section id="tools" class="py-24 bg-cardBg border-t border-gray-950 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-orbitron text-2xl font-black text-white uppercase tracking-wider">Aman's Gaming Toolkit</h2>
+                <p class="text-gray-500 text-sm mt-1">Apna in-game data calculate karo aur custom device settings pao.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Sensitivity Setup Custom Device Selector -->
+                <div class="bg-darkBg p-6 border border-gray-900 flex flex-col justify-between rounded">
+                    <div>
+                        <h3 class="font-orbitron text-sm font-bold text-neonBlue mb-4 uppercase tracking-wider">// Device Sensitivity Guide</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="text-xs text-gray-400 block mb-1">Apna Device Choose Karo</label>
+                                <select id="sens-hardware" class="w-full bg-cardBg border border-gray-800 rounded px-3 py-2 text-white text-xs">
+                                    <option value="lava-blaze">Lava Blaze 2 5G (Special Setup)</option>
+                                    <option value="android-general">Android Mobile (High Sensitivity)</option>
+                                    <option value="pc-tactical">PC / Keyboard Mouse User</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-400 block mb-1">Tracking Speed Pointer</label>
+                                <input type="range" id="sens-scale" min="1" max="10" value="8" class="w-full accent-neonBlue bg-cardBg mt-1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-900/60">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-[10px] font-orbitron text-gray-500">SUGGESTED CODE:</span>
+                            <span id="sens-profile-output" class="text-xs font-bold text-neonGreen font-orbitron">Loading...</span>
+                        </div>
+                        <p id="sens-profile-desc" class="text-gray-400 text-xs font-normal leading-snug">Settings select karein...</p>
+                    </div>
+                </div>
+
+                <!-- K/D Ratio Calculator -->
+                <div class="bg-darkBg p-6 border border-gray-900 flex flex-col justify-between rounded">
+                    <div>
+                        <h3 class="font-orbitron text-sm font-bold text-neonPurple mb-4 uppercase tracking-wider">// K/D Ratio Calculator</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <label class="text-xs text-gray-400 block mb-1">Total Kills</label>
+                                <input type="number" id="kd-kills" value="200" class="w-full bg-cardBg border border-gray-800 rounded px-3 py-2 text-white text-xs font-orbitron">
+                            </div>
+                            <div>
+                                <label class="text-xs text-gray-400 block mb-1">Total Matches</label>
+                                <input type="number" id="kd-matches" value="40" class="w-full bg-cardBg border border-gray-800 rounded px-3 py-2 text-white text-xs font-orbitron">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-900/60 flex justify-between items-center">
+                        <span class="text-xs font-orbitron text-gray-500">APKA CURRENT K/D:</span>
+                        <span id="kd-result" class="text-xl font-black font-orbitron text-neonGreen">5.00</span>
+                    </div>
+                </div>
+
+                <!-- FPS Booster Tips -->
+                <div class="bg-darkBg p-6 border border-gray-900 flex flex-col justify-between rounded">
+                    <div>
+                        <h3 class="font-orbitron text-sm font-bold text-neonGreen mb-4 uppercase tracking-wider">// Mobile FPS Tuning</h3>
+                        <ul class="text-xs text-gray-400 space-y-3 font-normal leading-relaxed">
+                            <li><strong class="text-white font-medium block">1. Cache File Cleansing:</strong> Setting me jaakar storage panels se game cache files regular clear karein.</li>
+                            <li><strong class="text-white font-medium block">2. Driver Preferences:</strong> System Developer Options me game graphic driver ko toggle on karein.</li>
+                            <li><strong class="text-white font-medium block">3. Ram Plus Options:</strong> Virtual ram expansions ko turn off rakhein taaki pure processors game engine par dhyan de ske.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gray-900/60 text-center">
+                        <span class="text-[9px] text-neonGreen font-semibold tracking-widest font-orbitron bg-neonGreen/5 px-4 py-1.5 border border-neonGreen/10 block rounded">HARDWARE STATUS: FULL PERFORMANCE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMUNITY SECTION -->
+    <section id="community" class="py-24 px-6 text-center max-w-4xl mx-auto">
+        <div class="bg-cardBg border border-gray-900 p-8 md:p-12 rounded">
+            <h2 class="font-orbitron text-2xl font-black text-white mb-4 uppercase tracking-wider">Join Our Gaming Circle</h2>
+            <p class="text-gray-400 text-sm mb-8 max-w-md mx-auto font-normal">
+                Sath me khelo, custom rooms aur matchmaking setups me coordinate karo. Aman aur baaki members server par active hain.
+            </p>
+            <a href="https://discord.com" target="_blank" class="inline-flex items-center space-x-3 bg-indigo-600 hover:bg-indigo-500 text-white font-orbitron font-bold text-xs tracking-widest px-8 py-3.5 rounded transition-all shadow-md">
+                <span>JOIN DISCORD SERVER</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-darkBg border-t border-gray-900 py-10 px-6 text-center text-xs text-gray-600 font-orbitron tracking-wider">
+        <div class="mb-2 text-gray-400 font-bold text-sm tracking-widest">ATUL'S SON AMAN</div>
+        <p>&copy; 2026 Atul's Son Aman. Created for passionate gamers.</p>
+    </footer>
+
+    <!-- REAL CHAT WIDGET SYSTEM -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <!-- Chat Icon Circular Button -->
+        <button id="chat-toggle" class="bg-neonBlue text-black font-orbitron font-black w-12 h-12 rounded-full flex items-center justify-center border border-white/10 focus:outline-none shadow-lg transition-transform hover:scale-105">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10c0 3.866-3.582 7-8 7a8.841 8.841 0 01-4.083-.98L2 17l1.338-3.123C2.493 12.767 2 11.434 2 10c0-3.866 3.582-7 8-7s8 3.134 8 7zM7 9H5v2h2V9zm8 0h-2v2h2V9zM9 9h2v2H9V9z" clip-rule="evenodd"></path></svg>
+        </button>
+
+        <!-- Chat Layout Box Drawer -->
+        <div id="chat-box" class="hidden absolute bottom-16 right-0 w-80 h-96 bg-cardBg border border-gray-800 shadow-2xl flex flex-col justify-between rounded overflow-hidden">
+            <!-- Box Header -->
+            <div class="bg-panelBg border-b border-gray-900 p-3 font-orbitron font-bold text-white text-xs flex justify-between items-center">
+                <span class="tracking-wider">AMAN'S CHAT ASSISTANT</span>
+                <span class="text-[9px] bg-neonGreen/10 border border-neonGreen/20 text-neonGreen px-1.5 py-0.5 rounded uppercase">Online</span>
+            </div>
+            <!-- Message Streams Area -->
+            <div id="chat-messages" class="flex-1 p-3 overflow-y-auto space-y-4 text-xs flex flex-col">
+                <div class="bg-darkBg p-3 border border-gray-900 rounded max-w-[85%] self-start text-gray-400">
+                    <span class="text-neonBlue font-bold font-orbitron block mb-1">Aman</span>
+                    Yo gamer! Batao kaunse game ki best sensitivity check karni hai ya kisi device ka graphics frame boost setting chahiye?
+                </div>
+            </div>
+            <!-- Input Panel Layout -->
+            <div class="p-2 border-t border-gray-900 flex gap-2 bg-darkBg">
+                <input type="text" id="chat-input" placeholder="Message type karo (BGMI, Free Fire)..." class="flex-1 bg-cardBg text-white border border-gray-800 rounded text-xs px-3 py-2 focus:outline-none focus:border-neonBlue">
+                <button id="chat-send" class="bg-neonBlue text-black px-4 py-2 font-orbitron font-bold text-xs uppercase tracking-wider rounded hover:bg-white transition-colors">SEND</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CODE LOGIC WORKFLOWS -->
+    <script>
+        // --- Mobile Dropdown Menu Controls ---
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+        // --- Live Search Filters for Game Cards ---
+        const gameSearch = document.getElementById('game-search');
+        const gameCards = document.querySelectorAll('.game-card');
+        gameSearch.addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase().trim();
+            gameCards.forEach(card => {
+                const searchTags = card.getAttribute('data-title');
+                card.style.display = searchTags.includes(query) ? "block" : "none";
+            });
+        });
+
+        // --- Live K/D Counter Module ---
+        const kdKills = document.getElementById('kd-kills');
+        const kdMatches = document.getElementById('kd-matches');
+        const kdResult = document.getElementById('kd-result');
+        function calculateKD() {
+            const kills = parseFloat(kdKills.value) || 0;
+            const matches = parseFloat(kdMatches.value) || 1;
+            kdResult.textContent = matches > 0 ? (kills / matches).toFixed(2) : kills.toFixed(2);
+        }
+        kdKills.addEventListener('input', calculateKD);
+        kdMatches.addEventListener('input', calculateKD);
+
+        // --- Device Specific Custom Sensitivity Selector ---
+        const sensHardware = document.getElementById('sens-hardware');
+        const sensScale = document.getElementById('sens-scale');
+        const sensOutput = document.getElementById('sens-profile-output');
+        const sensDesc = document.getElementById('sens-profile-desc');
+
+        function updateDeviceSensi() {
+            const currentHW = sensHardware.value;
+            const factor = parseInt(sensScale.value) || 5;
+
+            if(currentHW === "lava-blaze") {
+                sensOutput.textContent = `Lava Special [${factor * 11 + 5}]`;
+                sensDesc.innerHTML = `<span class='text-white font-medium'>Lava Blaze 2 5G</span> sensitivity setup: General ko 98 par lock karein aur Red-Dot ko around 92 rakhein close range headshots ke liye.`;
+            } else if (currentHW === "android-general") {
+                sensOutput.textContent = `Android High [${factor * 10}]`;
+                sensDesc.innerHTML = `General mobile setup layout. Camera sensitivity 95 aur scope movements balanced 4x aur 3x drag ratio par calibrated hain.`;
+            } else {
+                sensOutput.textContent = `PC Profile [eDPI:${factor * 120}]`;
+                sensDesc.innerHTML = `PC tactical standard speed guide. Base hardware DPI 800 select karein aur in-game sensitivity panel ko balanced low parameters par maintain rakhein.`;
+            }
+        }
+        sensHardware.addEventListener('change', updateDeviceSensi);
+        sensScale.addEventListener('input', updateDeviceSensi);
+        updateDeviceSensi();
+
+        // --- Natural Human Chat Bot System Loops ---
+        const chatToggle = document.getElementById('chat-toggle');
+        const chatBox = document.getElementById('chat-box');
+        const chatSend = document.getElementById('chat-send');
+        const chatInput = document.getElementById('chat-input');
+        const chatMessages = document.getElementById('chat-messages');
+
+        chatToggle.addEventListener('click', () => chatBox.classList.toggle('hidden'));
+
+        function postMessage(sender, text, isUser = false) {
+            const msgNode = document.createElement('div');
+            msgNode.className = `p-3 text-xs max-w-[85%] border rounded leading-relaxed ${isUser ? 'bg-panelBg border-purple-900/60 text-gray-200 self-end' : 'bg-darkBg border-gray-900 text-gray-400 self-start'}`;
+            
+            const nameSpan = document.createElement('span');
+            nameSpan.className = `font-bold font-orbitron block mb-1 tracking-wider text-[10px] ${isUser ? 'text-neonPurple' : 'text-neonBlue'}`;
+            nameSpan.textContent = sender;
+
+            const textSpan = document.createElement('span');
+            textSpan.textContent = text;
+
+            msgNode.appendChild(nameSpan);
+            msgNode.appendChild(textSpan);
+            chatMessages.appendChild(msgNode);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        function triggerResponse() {
+            const text = chatInput.value.trim();
+            if(!text) return;
+
+            postMessage('Me', text, true);
+            chatInput.value = '';
+
+            setTimeout(() => {
+                const query = text.toLowerCase();
+                let reply = "Bhai, is game ki right guide check kar raha hu. Tab tak tum hamara 'Gaming Tools' panel use karke manual setup check kar sakte ho.";
+                
+                if (query.includes('bgmi') || query.includes('pubg')) {
+                    reply = "BGMI ke liye simple tip hai brother: Graphics ko Smooth + Max frame rate select karo aur gyroscope clean drag lines ke sath close fight angles dominate karo.";
+                } else if (query.includes('free fire') || query.includes('ff') || query.includes('sensi') || query.includes('sensitivity')) {
+                    reply = "Free Fire me high sensitivity settings check karne ke liye Toolkit me 'Lava Special' combo option select karo, perfect numbers mil jayenge.";
+                } else if (query.includes('valorant') || query.includes('val')) {
+                    reply = "Valorant settings fixed hain: Apni windows raw input settings on rakho, base pointer speed normal 6/11 par calibrate karo reliable steady shots ke liye.";
+                } else if (query.includes('hello') || query.includes('hi') || query.includes('aman') || query.includes('bhai')) {
+                    reply = "Hello bhai! Batao, kounse mobile device ya game settings me koi help chahiye?";
+                }
+
+                postMessage('Aman', reply, false);
+            }, 600);
+        }
+
+        chatSend.addEventListener('click', triggerResponse);
+        chatInput.addEventListener('keypress', (e) => { if(e.key === 'Enter') triggerResponse(); });
+    </script>
+</body>
+</html>
